@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ConnectHub - Home</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <header class="navbar">
+      <div class="navbar-inner">
+        <a href="index.html" class="navbar-logo">ConnectHub</a>
+        <nav class="navbar-links">
+          <a href="index.html">Home</a>
+          <a href="profile.html">Profile</a>
+          <button id="logoutBtn" class="btn btn-primary btn-small">Logout</button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Home Page -->
+    <main class="container">
+      <section class="welcome">
+        <h2>Welcome, <span id="welcomeUser">User</span>!</h2>
+      </section>
+
+      <!-- Create Post Section -->
+      <section class="card create-post">
+        <h3>Create a Post</h3>
+        <textarea id="postContent" rows="4" placeholder="What's on your mind?"></textarea>
+        <button id="postBtn" class="btn btn-primary">Post</button>
+        <p id="postMessage" class="form-message"></p>
+      </section>
+
+      <!-- Posts List -->
+      <section class="posts-section">
+        <h3>Recent Posts</h3>
+        <div id="postsList" class="posts-list"></div>
+      </section>
+    </main>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

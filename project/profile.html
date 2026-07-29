@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ConnectHub - Profile</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <header class="navbar">
+      <div class="navbar-inner">
+        <a href="index.html" class="navbar-logo">ConnectHub</a>
+        <nav class="navbar-links">
+          <a href="index.html">Home</a>
+          <a href="profile.html">Profile</a>
+          <button id="logoutBtn" class="btn btn-primary btn-small">Logout</button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Profile Page -->
+    <main class="container">
+      <section class="card profile-card">
+        <img src="images/profile.svg" alt="Profile picture" class="profile-pic" />
+        <h2 id="profileName">User Name</h2>
+        <p id="profileBio" class="profile-bio">This is a short bio about the user.</p>
+
+        <div class="profile-stats">
+          <div class="stat">
+            <span id="followersCount" class="stat-count">0</span>
+            <span class="stat-label">Followers</span>
+          </div>
+          <div class="stat">
+            <span id="followingCount" class="stat-count">0</span>
+            <span class="stat-label">Following</span>
+          </div>
+        </div>
+
+        <!-- Follow button (UI only) -->
+        <button id="followBtn" class="btn btn-primary">Follow</button>
+      </section>
+
+      <!-- User's Posts -->
+      <section class="posts-section">
+        <h3>Your Posts</h3>
+        <div id="userPostsList" class="posts-list"></div>
+      </section>
+    </main>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
